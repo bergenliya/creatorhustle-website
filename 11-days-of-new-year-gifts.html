@@ -161,7 +161,7 @@ const ny=()=>{const p={};new Intl.DateTimeFormat("en-US",{timeZone:"America/New_
 return{n:TRY||Math.round((Date.UTC(p.year,p.month-1,p.day)-Date.UTC(y,m-1,d))/864e5)+1,left:86400-p.hour*3600-p.minute*60-p.second}};
 const draw=n=>{const li=i=>{const k=i+1;
 if(k===n){const t=DOOR_LINKS[i]?"a":"div";return `<${t} class="k now" ${DOOR_LINKS[i]?`href="${DOOR_LINKS[i]}"`:""}><span class="num">${k}</span><span class="ar"><img src="${PICS[k]}" alt=""></span><span class="dt">${day(i)}</span><b>${GIFTS[i][0]}</b></${t}>`}
-if(k<n)return `<div class="k was"><span class="num">${k}</span><span class="ar"><img src="${PICS[k]}" alt=""></span><span class="dt">Door is closed</span><b>${GIFTS[i][0]}</b></div>`;
+if(k<n)return `<div class="k was"><span class="ar"><img src="${PICS[0]}" alt=""><i>${k}</i></span><span class="dt">Door is closed</span><b>${GIFTS[i][0]}</b></div>`;
 return `<div class="k c${i%4===2||k===11?2:i%4}">`+(k===11?`<span class="arch"><img src="${$(".two>img").dataset.still}" alt=""><i>11</i></span><span class="dt">${day(i)} · the last door</span>`:`<span class="ar"><img src="${PICS[0]}" alt=""><i>${k}</i></span><span class="dt">${day(i)}</span>`)+"</div>"};
 $("#doors").innerHTML=GIFTS.map((_,i)=>`<li>${li(i)}</li>`).join("");
 const g=GIFTS[n-1],l=DOOR_LINKS[n-1];
