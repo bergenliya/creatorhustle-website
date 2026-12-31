@@ -17,6 +17,7 @@ Contact: liya@creatorhustle.ai · Instagram: https://www.instagram.com/creatorhu
 - [AI Support Ticket Hub](https://creatorhustle.ai/ai-support-ticket-hub): Claude Skill for building an AI support ticket hub with drafted replies, phone alerts and one-click answers.
 - [AI Collab Request Hub](https://creatorhustle.ai/ai-collab-request-hub): Claude Skill for building a collab request hub with AI-drafted replies that check fit.
 - [Build Your Own Website with AI](https://creatorhustle.ai/build-your-own-website-with-ai): Claude Skill that guides you through building a business website and publishing it free on your own domain.
+- [Tokens on a Budget Pack](https://creatorhustle.ai/tokens-on-a-budget): pack that helps coaches and creators save tokens and get more done before they hit their Claude limit, with a 30-tip guide, a Claude skill and five bonuses ($19).
 - [Creator Hustle shop](https://creatorhustle.shop): low-cost AI tools, Claude Skills, Canva prompt libraries and done-for-you kits.
 
 ## Work with Liya

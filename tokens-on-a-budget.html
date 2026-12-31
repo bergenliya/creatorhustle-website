@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="30 simple ways to save tokens and get more done before you hit your Claude limit. A guide, prompts, quick cheat sheets and a Claude skill for coaches and creators.">
+  <meta name="theme-color" content="#17191f">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <!-- Apply the saved theme before first paint to avoid a light flash
+       for dark-mode users. Kept inline on purpose. -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("site-theme");
+        if (t) document.documentElement.setAttribute("data-theme", t);
+        else if (window.matchMedia("(prefers-color-scheme: dark)").matches)
+          document.documentElement.setAttribute("data-theme", "dark");
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- The hero photo is the largest contentful paint; fetch it early -->
+  
+  <title>Tokens on a Budget Pack | Creator Hustle AI</title>
+
+  <!-- Fonts: Inter (all sans-serif). Swap the family in css/style.css → --font-base -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <!-- SEO: canonical, social and structured data -->
+  <link rel="canonical" href="https://creatorhustle.ai/tokens-on-a-budget">
+  <meta property="og:site_name" content="Creator Hustle AI">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tokens on a Budget Pack | Creator Hustle AI">
+  <meta property="og:description" content="30 simple ways to save tokens and get more done before you hit your Claude limit. A guide, prompts, quick cheat sheets and a Claude skill for coaches and creators.">
+  <meta property="og:url" content="https://creatorhustle.ai/tokens-on-a-budget">
+  <meta property="og:image" content="https://creatorhustle.ai/assets/skills/tokens-on-a-budget-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://creatorhustle.ai/tokens-on-a-budget#page",
+   "url": "https://creatorhustle.ai/tokens-on-a-budget",
+   "name": "Tokens on a Budget Pack | Creator Hustle AI",
+   "description": "30 simple ways to save tokens and get more done before you hit your Claude limit. A guide, prompts, quick cheat sheets and a Claude skill for coaches and creators.",
+   "isPartOf": {
+    "@id": "https://creatorhustle.ai/#site"
+   },
+   "publisher": {
+    "@id": "https://creatorhustle.ai/#org"
+   },
+   "inLanguage": "en"
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://creatorhustle.ai/tokens-on-a-budget#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How much will I save?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "I can't promise a number, because it depends on how you work and which plan you're on. The 7-day reset shows you how to check your own usage before and after, so you can see what helped."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will this raise my Claude limit?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Nothing in here raises or gets around your plan's limit. It helps you use less of it on things you don't need, so there's more left for your real work. And if you've simply outgrown your plan, the guide helps you work out whether upgrading makes sense."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need to be techy?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The guide, the prompts and the cheat sheets are written in plain English. If you can type a message to Claude and upload a file, you can use them. There's a step-by-step setup guide for the skill too."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What do I need?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A Claude account and a computer to add the skill. Anthropic says skills work on free and paid Claude plans, as long as code execution and file creation is switched on in your settings. The setup guide shows you where."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need Claude Code?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Everything except Bonus 5 is for the normal Claude app. Bonus 5 is an extra for people who already use Claude Code, and part of it needs Node, a free program."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it work with ChatGPT or Gemini?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It's made for Claude. Some of the habits, like starting a new chat for each job, are useful with other AI tools too, but the steps, the model picker and the skill are all about Claude."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+  <script src="/site-analytics.js" defer></script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============================================================
+       HEADER / NAVIGATION
+       Sticky header. Gets .scrolled class via JS after 50px scroll.
+  ============================================================ -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+
+      <a href="index.html" class="logo" aria-label="Creator Hustle AI, home">
+        <img class="logo-svg" src="assets/logo.png" alt="Creator Hustle AI" width="463" height="243">
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="index.html#offers" class="nav-link">Courses</a></li>
+          <li><a href="skills-shop.html" class="nav-link active" aria-current="page">AI Skills</a></li>
+          <li><a href="index.html#about" class="nav-link">About</a></li>
+          <li><a href="work-with-me.html" class="nav-link">Work with me</a></li>
+          <li><a href="support.html" class="nav-link">Support</a></li>
+        </ul>
+        <a href="pdf-to-interactive-workbook.html" class="btn btn-primary btn-sm nav-cta">Get the free skill</a>
+        <a href="https://creatorhustle.shop" class="btn btn-dark btn-sm nav-shop" target="_blank" rel="noopener">Shop</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+          <!-- Sun icon (shown in dark mode) -->
+          <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <!-- Moon icon (shown in light mode) -->
+          <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+
+        <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <section class="hero hero--page" id="hero">
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <p class="hero-eyebrow animate-on-load" style="--delay: 0">For Claude users</p>
+        <h1 class="hero-title animate-on-load" style="--delay: 1">Get more done before <span class="hero-title-accent">you hit your limit</span></h1>
+        <p class="hero-subtitle animate-on-load" style="--delay: 2">30 simple ways to save tokens, plus prompts, cheat sheets and a Claude skill <span class="hl-sub">that helps as you work.</span></p>
+        <div class="hero-actions animate-on-load" style="--delay: 3">
+          <a href="#buy" class="btn btn-primary btn-lg">Get the pack &middot; $19 <svg class="btn-arrow" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section problem-section" id="problem">
+      <div class="container narrow-wrap">
+        <div class="offers-header animate-on-scroll">
+          <span class="section-eyebrow">Sound familiar?</span>
+          <h2 class="section-title">You sit down to work, and Claude tells you to come back later</h2>
+        </div>
+        <ul class="problem-list animate-on-scroll">
+          <li>You hit your limit halfway through a sales page</li>
+          <li>You send “make it shorter” six times and wonder where your usage went</li>
+          <li>You're thinking of paying for a bigger plan, but you're not sure you need one</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section collab" id="introducing">
+      <div class="container">
+        <div class="intro-grid">
+          <div class="animate-on-scroll">
+            <span class="section-eyebrow">Introducing</span>
+            <h2 class="section-title align-left">Tokens on a Budget Pack</h2>
+            <p class="intro-text">A lot of your plan can go on things you don't need: old conversation, files Claude has already read, and apps you forgot were switched on.</p>
+            <p class="intro-text">This pack shows you where it goes and what to change, in plain English. Start with a few quick habits, copy the prompts that get it right in one message, and let the Token Budget Coach help you as you go.</p>
+          </div>
+          <div class="intro-media animate-on-scroll"><img src="assets/skills/tokens-on-a-budget.jpg" alt="Tokens on a Budget Pack with the guide, cheat sheets, prompts and the Token Budget Coach Claude skill" loading="lazy" decoding="async" width="900" height="1125" class="prod-mock"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="inside">
+      <div class="container">
+        <div class="offers-header animate-on-scroll">
+          <span class="section-eyebrow">What's inside</span>
+          <h2 class="section-title">Everything in the pack</h2>
+        </div>
+        <div class="hiw-grid"><div class="hiw-box animate-on-scroll"><span class="hiw-no">1</span><div><h3>The Tokens on a Budget Guide</h3><p>A 16-page PDF with 30 tips, 10 prompts to copy and a 7-day reset. Only got ten minutes? It tells you which three tips to do first.</p></div></div><div class="hiw-box animate-on-scroll"><span class="hiw-no">2</span><div><h3>Token Budget Coach</h3><p>A Claude skill that tidies up a messy prompt, suggests a model, writes a handover note for your next chat and helps when you’re close to your limit.</p></div></div><div class="hiw-box animate-on-scroll"><span class="hiw-no">3</span><div><h3>Four print-and-keep bonuses</h3><p>The Nine Habits Cheat Sheet, 25 One-Message Prompts, the Model Picker and the Limit Rescue Card for the day you hit the wall.</p></div></div><div class="hiw-box animate-on-scroll"><span class="hiw-no">4</span><div><h3>A bonus for Claude Code users</h3><p>Three helpers, a usage checker, a setup declutter and a set of token budget rules. Only use the normal Claude app? You can skip this one.</p></div></div></div>
+      </div>
+    </section>
+
+    <section class="section collab" id="faq-q">
+      <div class="container narrow-wrap">
+        <div class="offers-header animate-on-scroll">
+          <span class="section-eyebrow">FAQ</span>
+          <h2 class="section-title">Questions, answered</h2>
+        </div>
+        <div class="faq-cards animate-on-scroll">
+          <details class="faq-card"><summary>How much will I save?</summary><p>I can't promise a number, because it depends on how you work and which plan you're on. The 7-day reset shows you how to check your own usage before and after, so you can see what helped.</p></details>
+          <details class="faq-card"><summary>Will this raise my Claude limit?</summary><p>No. Nothing in here raises or gets around your plan's limit. It helps you use less of it on things you don't need, so there's more left for your real work. And if you've simply outgrown your plan, the guide helps you work out whether upgrading makes sense.</p></details>
+          <details class="faq-card"><summary>Do I need to be techy?</summary><p>No. The guide, the prompts and the cheat sheets are written in plain English. If you can type a message to Claude and upload a file, you can use them. There's a step-by-step setup guide for the skill too.</p></details>
+          <details class="faq-card"><summary>What do I need?</summary><p>A Claude account and a computer to add the skill. Anthropic says skills work on free and paid Claude plans, as long as code execution and file creation is switched on in your settings. The setup guide shows you where.</p></details>
+          <details class="faq-card"><summary>Do I need Claude Code?</summary><p>No. Everything except Bonus 5 is for the normal Claude app. Bonus 5 is an extra for people who already use Claude Code, and part of it needs Node, a free program.</p></details>
+          <details class="faq-card"><summary>Does it work with ChatGPT or Gemini?</summary><p>It's made for Claude. Some of the habits, like starting a new chat for each job, are useful with other AI tools too, but the steps, the model picker and the skill are all about Claude.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section price-pink" id="buy">
+      <div class="container">
+        <div class="price-card animate-on-scroll">
+          <span class="section-eyebrow">Guide + Claude skill + 5 bonuses</span>
+          <h2 class="section-title">Tokens on a Budget Pack</h2>
+          <p class="price-big">$19</p>
+          <ul class="svc-list"><li><strong>Guide:</strong> Tokens on a Budget Guide, 16 pages with 30 tips</li><li><strong>Claude skill:</strong> Token Budget Coach, with a step-by-step setup guide</li><li><strong>Bonus 1:</strong> Nine Habits Cheat Sheet</li><li><strong>Bonus 2:</strong> 25 One-Message Prompts</li><li><strong>Bonus 3:</strong> Model Picker</li><li><strong>Bonus 4:</strong> Limit Rescue Card</li><li><strong>Bonus 5:</strong> Claude Code Helpers, for Claude Code users</li><li>Help from support if you get stuck</li></ul>
+          <a href="tokens-on-a-budget-checkout.html" class="btn btn-black btn-lg">Get instant access <svg class="btn-arrow" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <p class="price-note">One-time payment. Instant access in your course library.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bio-strip" id="bio">
+      <div class="container bio-strip-inner animate-on-scroll">
+        <img src="assets/liya-bio-pink.jpg" alt="Liya Bergen smiling in a pink jumper" loading="lazy" decoding="async" width="560" height="560" style="object-position:50% 50%">
+        <p><strong>Hi, I'm Liya, founder of Creator Hustle AI.</strong> I've been building online courses and digital products since 2014. These days I work in short sessions while my daughter naps, so hitting a limit at the wrong moment can cost me the whole day's work. These are the habits and tools I put together so I can finish what I sat down to do.</p>
+      </div>
+    </section>
+
+    <section class="section closing-section" id="closing">
+      <div class="container narrow-wrap animate-on-scroll" style="text-align:center">
+        <h2 class="section-title">Pick two tips and use them today</h2>
+        <p class="section-subtitle">You don't need to do all 30. A couple of small changes are enough to start with, and the rest will be waiting in your library when you want them.</p>
+        <p style="font-size:13px;opacity:.7;margin-top:24px">Tokens on a Budget Pack is an independent product by Creator Hustle AI. It isn't made, approved or sponsored by Anthropic, and Claude is a trademark of its owner.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER — dark closer with giant wordmark
+  ============================================================ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+
+      <div class="footer-brand">
+        <img class="logo-svg" src="assets/logo.png" alt="Creator Hustle AI" width="463" height="243" loading="lazy">
+        <p class="footer-tagline">
+          Simple AI tools and courses for coaches and creators who want to
+          work less and still grow.
+        </p>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/creatorhustle.ai/" class="footer-social-link" aria-label="Instagram" target="_blank" rel="noopener">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37a4 4 0 1 1-7.91 1.17 4 4 0 0 1 7.91-1.17z"/><path d="M17.5 6.5h.01"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <nav class="footer-col" aria-label="Footer navigation">
+        <h3 class="footer-heading">Navigate</h3>
+        <ul class="footer-links">
+          <li><a href="index.html#hero">Home</a></li>
+          <li><a href="index.html#offers">Courses</a></li>
+          <li><a href="skills-shop.html">AI Skills</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#contact">Waitlists</a></li>
+          <li><a href="work-with-me.html">Work with me</a></li>
+          <li><a href="collaborate.html">Collaborate</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Legal</h3>
+        <ul class="footer-links">
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="terms-of-use.html">Terms of Use</a></li>
+          <li><a href="disclaimer.html">Disclaimer</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Contact</h3>
+        <ul class="footer-links">
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="support.html" class="footer-link-highlight">Customer Support</a></li>
+          <li><a href="https://go.coursehustle.com/l/" target="_blank" rel="noopener">Course login</a></li>
+          <li><a href="mailto:liya@creatorhustle.ai">liya@creatorhustle.ai</a></li>
+          <li><a href="https://www.instagram.com/creatorhustle.ai/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://creatorhustle.shop" target="_blank" rel="noopener">Shop</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Creator Hustle AI. All rights reserved.</p>
+      <a href="#main" class="footer-top-btn" aria-label="Back to top">
+        <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+      </a>
+    </div>
+
+  </footer>
+
+  <script src="js/main.js"></script>
+  <!-- Fillout embed loader (contact form) -->
+  <script src="https://server.fillout.com/embed/v1/" async></script>
+</body>
+</html>
