@@ -201,7 +201,7 @@
       var orderToken;
       elements.submit().then(function (r) {
         if (r.error) throw r.error;
-        return api("/checkout", { funnel: co.getAttribute("data-funnel"), email: email, full_name: fullName, first_name: name, bump: !!(bump && bump.checked) });
+        return api("/checkout", { funnel: co.getAttribute("data-funnel"), email: email, full_name: fullName, first_name: name, bump: !!(bump && bump.checked), ref: (window.chRef && window.chRef()) || undefined });
       }).then(function (res) {
         if (!res.clientSecret) throw new Error(res.error || "We couldn't start your order. Please try again.");
         orderToken = res.orderToken; store("ch_order", orderToken);
